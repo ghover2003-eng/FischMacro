@@ -2,8 +2,6 @@
 
 Auto fishing helper for Fisch on Roblox (Windows).
 
-**Warning:** Roblox does not allow macros like this. Using it can get your account banned. Use it at your own risk.
-
 ## How to use
 1. Open Roblox and join Fisch. Hold your rod and face the water.
 2. Run `FischMacro.exe` and keep its window on the far left of the screen.
