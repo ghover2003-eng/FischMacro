@@ -1,0 +1,297 @@
+# Fisch rods (Dec 2026)
+
+## Mechanical Rods (14)
+- Apollo's Sunshot
+- Black Fairy
+- Dutchman's Rod
+- Jinglestar Rod
+- Meteoric Rod
+- MiguRod
+- Noiseform
+- Nutcracker Caster
+- Oppressor
+- Pinion's Aria
+- Record Breaker
+- Stellarwave Melody
+- Tranquility Rod
+- Xorcist Rod
+
+## Normal Rods (277)
+No special mechanic found, but not each one was checked.
+- Abaia's Spite
+- Abyssal Specter Rod
+- Acidgrinder
+- Adventurer's Rod
+- Anchor n' Chain
+- Ancient Idol Rod
+- Antler Rod
+- Arctic Rod
+- Artisan Rod
+- Astraeus Serenade
+- Astral Rod
+- Astralhook Rod
+- Auric Rod
+- Aurora Rod
+- Avalanche Rod
+- Axe of Rhoads
+- Azure of Lagoon
+- Bat Whisperer Rod
+- Beach Ball Rod
+- Bellona's Waraxe
+- Birthday Candle Rod
+- Blade of Glorp
+- Blazebringer Rod
+- Bloomspire
+- Bloomspire: Blooming Splendor
+- Bloomspire: Slumbering Elegance
+- Bloomspire: Twisted Toxins
+- Boglin Branch
+- Bone Blade
+- Boreal Rod
+- Breeze Caster
+- Brick Built Rod
+- Brick Rod
+- Brine-Infused Rod
+- Brother's Rod
+- Buddy Bond Rod
+- Bunnybloom Caster
+- Candy Cane Rod
+- Candy Cane-Clobber
+- Carbon Rod
+- Carrot Rod
+- Castbound
+- Celestial Rod
+- Cerebra
+- Cerulean Fang Rod
+- Challenger's Rod
+- Champions Rod
+- Chasm-Stalker
+- Cheeto Rod
+- Christmas Tree Rod
+- Chrysalis
+- Cinder Block Rod
+- Cinderstring
+- Clickbait Caster
+- Clover Rod
+- Cookie Caster
+- Coral Rod
+- Cornucopia Rod
+- Creamsicle Rod
+- Crew Rod
+- Crimsonwrath
+- Crowbar
+- Cryolash
+- Crystalized Rod
+- Cupid's Bow
+- Cupid's Embrace
+- Cusk Purger
+- D.R.E.D.
+- Darkheart
+- Dave Rod
+- Daybreaker Rod
+- Dead Man's Rod
+- Decayed Rod
+- Demon-Slayer
+- Depthseeker Rod
+- Destiny Rod
+- Doomsekkar Rod
+- Dreambreaker
+- Dusekkar Rod
+- Duskwire
+- Eardrum
+- Egg Rod
+- Eidolon Rod
+- Elder Mossripper
+- Eldritch Rod
+- Electric Guitar
+- Ethereal Prism Rod
+- Event Horizon Rod
+- Evil Pitchfork
+- Experimental Rod
+- Fabulous Rod
+- Fallen Divinity
+- Fallen Rod
+- Fallen Snowblade
+- Fang of the Eclipse
+- Fangsplitter
+- Fast Rod
+- Firefly Rod
+- Firework Rod
+- Fischer's Rod
+- Fischmas Rod
+- Fish Photographer
+- Fixer's Rod
+- Flimsy Rod
+- Floatie Rod
+- Fortune Rod
+- Free Spirit Rod
+- Friendly Rod
+- Frog Rod
+- Frost Warden Rod
+- Frostbane Rod
+- Frostfire Rod
+- Fruitline
+- Fungal Rod
+- Gardenkeeper Rod
+- Gemstone Rod
+- Gift Rod
+- Gingerbread Rod
+- Great Dreamer Rod
+- Great Rod of Oscar
+- Hades' Soul-Scythe
+- Halibut Harpoon
+- Hammyshork
+- Haunted Rod
+- Heaven's Rod
+- Ice Warpers Rod
+- Igneous Rupturer
+- Jack-o-Blazer
+- Katana Rod
+- Kings Rod
+- Kraken Rod
+- Krampus's Rod
+- Krampus-Kutter
+- Lemonade Serenade
+- Leprechaun Line
+- Leviathan's Fang Rod
+- Liberty-Line
+- Lobster Rod
+- Long Rod
+- Lucid Rod
+- Lucky Rod
+- Lullaby
+- Luminescent Oath
+- Luminous Rod
+- Maelstrom
+- Magma Rod
+- Magnet Rod
+- Marrow Rod
+- Masterline Rod
+- Merchant Rod
+- Merlin's Staff
+- Microphone Rod
+- Midas Rod
+- Milk Rod
+- Mission Specialist's Rod
+- Moonlit Rod
+- Mythical Rod
+- Nates Blade
+- Necrotic Rod
+- New Years Rod
+- Nico's Yarncaster
+- NilCaster
+- No-Life Rod
+- Noctone
+- Nocturnal Rod
+- North Pole
+- North-Star Rod
+- Northstar Line
+- Olympian Godbreaker
+- Omniscient Spinecaster
+- Onirifalx
+- Original No-Life Rod
+- Paintbrush
+- Paleontologist's Rod
+- Paper Fan Rod
+- Part
+- Patriot Rod
+- Pen Rod
+- Peppermint Rod
+- Phoenix Rod
+- Plaguereaver
+- Plastic Rod
+- Polaris Serenade
+- Pool Noodle Rod
+- Popsicle Rod
+- Poseidon Rod
+- Poseidon's Lance
+- Precision Rod
+- Rainbow Cluster Rod
+- Random Rod
+- Rapid Rod
+- Reinforced Rod
+- Relic Rod
+- Remembrance
+- Requiem
+- Resourceful Rod
+- Riptide Rod
+- Rod of the Cosmos
+- Rod of the Depths
+- Rod of the Eternal King
+- Rod of the Exalted One
+- Rod of the Forgotten Fang
+- Rod of the Nevermoor
+- Rod of the Singularity
+- Rod of the Zenith
+- Rod of Time
+- Rose Rend
+- Rose Rod
+- Ruinous Oath
+- Sand Castle Caster
+- Sanguine Spire
+- Santa's Miracle Rod
+- Santa's Wishkeeper
+- Scalding Hook
+- Scarlet Ravager
+- Scarlet Spincaster Rod
+- Scavenger Rod
+- Scurvy Rod
+- Seasons Rod
+- Seraphic Rod
+- Shady Rod
+- Shamrock Rod
+- Silly Fun Happy Rod
+- Smurf Rod
+- Snowman Rod
+- SOULREAPER
+- Soulseamed Felina
+- Sovereign Doombringer
+- Spirit of the Forest
+- Spiritbinder
+- Splitbranch Twig
+- Spooky Rod
+- Starshell Rod
+- Steady Rod
+- Steampunk Rod
+- Stone Hammer
+- Stone Rod
+- Summit Rod
+- Sunken Rod
+- Superstar Rod
+- Sweet-Stinger
+- Sword of Darkness
+- Sword of Light
+- Tempest Rod
+- Terrotrapper
+- Test Rod
+- Thalassar's Ruin
+- The Boom Ball
+- The Lost Rod
+- Tidal Wave Rod
+- Tidemourner
+- Tiki Rod
+- Titanium Rod
+- Toxic Spire Rod
+- Toxinburst Rod
+- Training Rod
+- Treasure Rod
+- Trident Rod
+- Tryhard Rod
+- Turkey-Leg Line
+- Upside-Down Rod
+- Verdant Oath
+- Verdant Shear Rod
+- View Smasher
+- Vinefang Rod
+- Vineweaver Rod
+- Volcanic Rod
+- Voyager Rod
+- Webweaver Rod
+- Wicked Fang Rod
+- Wildflower Rod
+- Wind Elemental
+- Wingkeeper
+- Wingripper
+- Wisdom Rod
+- Zeus Rod
+- Zeus's Thundermaul
